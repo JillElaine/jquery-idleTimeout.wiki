@@ -15,7 +15,7 @@ Dynamic iframes within Jquery dialogs are automatically checked. The script 'lis
 Iframes added to the body of the page require a manual 'iframe recheck'. Please add this snippet of code to the same function that inserts the iframe: **$.fn.idleTimeout().iframeRecheck()**.
 
 **Example:** 
-    <input type="button" value="Insert New Iframe - Same Domain" onclick='$("#iframe_id").append("<iframe src=\"iframe-same-origin-child.html\"></iframe>");$.fn.idleTimeout().iframeRecheck();'>
+      <input type="button" value="Insert New Iframe - Same Domain" onclick='$("#iframe_id").append("<iframe src=\"iframe-same-origin-child.html\"></iframe>");$.fn.idleTimeout().iframeRecheck();'>
 
 ###IFRAME ISSUES
 Iframe functionality and enhancement was added after two issues were submitted.
