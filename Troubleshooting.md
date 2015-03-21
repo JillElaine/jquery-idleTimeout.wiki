@@ -8,7 +8,7 @@ Required - load before jquery-idleTimeout
 * JQuery UI version 1.9 or newer
 * Marcuswestin's store.js, version 1.3.4 or newer: https://github.com/marcuswestin/store.js
 
-#IFRAMES NOT WORKING?
+###IFRAMES NOT WORKING?
 For 'activity detection' within iframes to work, the content of iframes must be from the *same domain* (same origin). This means the page within the iframes must be use the same protocol, host and port. 
 
 There are methods for 'relaxing' the same domain policy. Please read: http://en.wikipedia.org/wiki/Same-origin_policy
