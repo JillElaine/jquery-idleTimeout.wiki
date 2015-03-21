@@ -8,6 +8,13 @@ Required - load before jquery-idleTimeout
 * JQuery UI version 1.9 or newer
 * Marcuswestin's store.js, version 1.3.4 or newer: https://github.com/marcuswestin/store.js
 
+JQuery and JQuery UI may be loaded from Google's hosted libraries: 
+https://developers.google.com/speed/libraries/devguide#jquery
+
+Example:
+`<script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js" type="text/javascript"></script>`
+`<script src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.3/jquery-ui.min.js" type="text/javascript"></script>`
+
 ###IFRAMES NOT WORKING?
 For 'activity detection' within iframes to work, the content of iframes must be from the *same domain* (same origin). This means the page within the iframes must be use the same protocol, host and port. 
 
