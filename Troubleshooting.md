@@ -13,8 +13,9 @@ For 'activity detection' within iframes to work, the content of iframes must be 
 
 There are methods for 'relaxing' the same domain policy. Please read: http://en.wikipedia.org/wiki/Same-origin_policy
 
-*Dynamic Iframes - Iframes added after the page has loaded:*
+**Dynamic Iframes - Iframes added after the page has loaded:**
 * Iframes within JQuery UI Dialogs (popups) should be automatically added to 'activity detection'.
 * Iframes added to the body of the page require an 'iframe recheck' function call. Please add this code to the same function that adds the iframe: *$.fn.idleTimeout().iframeRecheck();*
 
+Please review the iframe demo page: http://jillelaine.github.io/jquery-idleTimeout/iframe-demo.html
 
