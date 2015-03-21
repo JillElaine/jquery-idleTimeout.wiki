@@ -1,6 +1,9 @@
 ###IMPORTANT
 For 'activity detection' within iframes to work, the content of iframes must be from the same domain (same origin). This means the page within the iframes must be use the same protocol, host and port. There are methods for 'relaxing' the same domain policy. Please read: http://en.wikipedia.org/wiki/Same-origin_policy
 
+###IFRAMES DEMO
+http://jillelaine.github.io/jquery-idleTimeout/iframe-demo.html
+
 ###HOW IT WORKS
 The addition of 'activity detection' to iframes is tricky. Iframes on the page must first be found, and then an 'activity event' listener is added to each iframe. This allows activity detected within the iframe to 'bubble' to the parent page.
 
