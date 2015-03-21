@@ -1,5 +1,7 @@
 ###IMPORTANT
-For 'activity detection' within iframes to work, the content of iframes must be from the same domain (Same-Origin Policy). This means the page within the iframes must be use the same protocol, host and port. There are methods for 'relaxing' the same-origin policy. Please read: http://en.wikipedia.org/wiki/Same-origin_policy
+For 'activity detection' within iframes to work, the content of iframes must be from the same domain (Same-Origin Policy). This means the page within the iframes must be use the same protocol, host and port.
+
+There are methods for 'relaxing' the same-origin policy. Please read: http://en.wikipedia.org/wiki/Same-origin_policy
 
 Many WYSIWYG editors, such as TinyMCE and CKEditor, put their editable text area within iframes. Additionally, these WYSIWYG editors are often dynamically inserted into the page. Please read the DYNAMIC IFRAMES section below.
 
