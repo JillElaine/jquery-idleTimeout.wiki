@@ -12,6 +12,7 @@ JQuery and JQuery UI may be loaded from Google's hosted libraries:
 https://developers.google.com/speed/libraries/devguide#jquery
 
 Example:
+
 `<script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js" type="text/javascript"></script>`
 `<script src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.3/jquery-ui.min.js" type="text/javascript"></script>`
 
