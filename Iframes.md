@@ -1,6 +1,8 @@
 ###IMPORTANT
 For 'activity detection' within iframes to work, the content of iframes must be from the same domain (Same-Origin Policy). This means the page within the iframes must be use the same protocol, host and port. There are methods for 'relaxing' the same-origin policy. Please read: http://en.wikipedia.org/wiki/Same-origin_policy
 
+Many WYSIWYG editors, such as TinyMCE and CKEditor, put their editable text area within iframes. Additionally, these WYSIWYG editors are often dynamically inserted into the page. Please read the DYNAMIC IFRAMES section below.
+
 ###IFRAMES DEMO
 View the source of this page for examples: http://jillelaine.github.io/jquery-idleTimeout/iframe-demo.html
 
@@ -10,7 +12,7 @@ The addition of 'activity detection' to iframes is tricky. Iframes on the page m
 ###DYNAMIC IFRAMES
 Iframes that are added to the page *AFTER* the page loads require an 'iframe recheck'. In other words, the new iframes must first be 'found', and then the 'activity event' listener is added to them (assuming they meet the Same-Origin Policy).
 
-Dynamic iframes within Jquery dialogs are *automatically* checked for iframes. The script 'listens' for new dialogs and initiates an 'iframe recheck' every time a dialog is opened.
+**Dynamic iframes within Jquery dialogs** are *automatically* checked for iframes. The script 'listens' for new dialogs and initiates an 'iframe recheck' every time a dialog is opened.
 
 **Iframes added to the body of the page** require a manual 'iframe recheck'. Please add this snippet of code to the same function that inserts the iframe: **$.fn.idleTimeout().iframeRecheck()**.
 
