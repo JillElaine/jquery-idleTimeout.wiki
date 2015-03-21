@@ -18,7 +18,8 @@ Iframes that are added to the page *AFTER* the page loads require an 'iframe rec
 
 **Iframes added to the body of the page** require a manual 'iframe recheck'. Please add this snippet of code to the same function that inserts the iframe: **$.fn.idleTimeout().iframeRecheck()**.
 
-**Example:** 
+**Example:**
+
 `<input type="button" value="Insert New Iframe" onclick='$("#iframe_id").append("<iframe src=\"iframe-same-origin-child.html\"></iframe>");$.fn.idleTimeout().iframeRecheck();'>`
 
 ###IFRAME ISSUES
