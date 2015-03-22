@@ -16,7 +16,7 @@ Iframes that are added to the page *AFTER* the page loads require an 'iframe rec
 
 **Dynamic iframes within Jquery dialogs** are *automatically* checked for iframes. The script 'listens' for new dialogs and initiates an 'iframe recheck' every time a dialog is opened.
 
-**Iframes added to the body of the page** require a manual 'iframe recheck'. Please add this snippet of code to the same function that inserts the iframe: **$.fn.idleTimeout().iframeRecheck()**.
+**Iframes added to the body of the page** require a manual 'iframe recheck'. Please add this snippet of code to run after the function that inserts the iframe: **$.fn.idleTimeout().iframeRecheck()**.
 
 **Example:**
 
