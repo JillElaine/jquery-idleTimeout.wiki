@@ -1,9 +1,15 @@
-###IMPORTANT
+###GENERAL INFORMATION
+Iframes can contain forms, photo galleries, and so forth. It's important to detect activity within them.
+
+Jquery-IdleTimeout can detect activity within iframes on your site, including iframes within JQuery dialogs, nested iframes and iframes inserted dynamically into the body of the page.
+
+Many WYSIWYG editors, such as TinyMCE and CKEditor, put their editable text area within iframes. Additionally, these WYSIWYG editors are often dynamically inserted into the page. Please read the DYNAMIC IFRAMES section below.
+
+###IFRAMES - SAME-ORIGIN POLICY
 For 'activity detection' within iframes to work, the content of iframes must be from the same domain (Same-Origin Policy). This means the page within the iframes must be use the same protocol, host and port.
 
 There are methods for 'relaxing' the same-origin policy. Please read: http://en.wikipedia.org/wiki/Same-origin_policy
 
-Many WYSIWYG editors, such as TinyMCE and CKEditor, put their editable text area within iframes. Additionally, these WYSIWYG editors are often dynamically inserted into the page. Please read the DYNAMIC IFRAMES section below.
 
 ###IFRAMES DEMO
 View the source of this page for examples: http://jillelaine.github.io/jquery-idleTimeout/iframe-demo.html
