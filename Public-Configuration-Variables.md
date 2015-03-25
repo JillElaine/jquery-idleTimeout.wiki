@@ -6,7 +6,7 @@ All user messages may be translated to your desired language via the configurati
 
 **activityEvents Variable**
 
-The *activityEvents* variable is a string of event names. The default setting for *activityEvents* is 'click keypress scroll wheel mousewheel mousemove' and covers most common keyboard and mouse events. 
+The *activityEvents* variable is a string of event names. The default setting for *activityEvents* is *'click keypress scroll wheel mousewheel mousemove'* and covers most common keyboard and mouse events. 
 
 Each event name must be separated by one space. Note that the 'mousemove' event adds some overhead to the function as it fires multiple times on even small mouse movements. And [some browsers](https://github.com/JillElaine/jquery-idleTimeout/issues/13) may detect the 'mousemove' event even when the mouse has not moved. 
 
