@@ -7,9 +7,7 @@ Jquery-idleTimeout can detect activity within iframes on your site, including:
 
 * Iframes within JQuery dialogs (popups)
 * Nested iframes (iframes within iframes)
-* Iframes inserted dynamically into the body of the page
-
-Note that WYSIWYG editors in iframes may be dynamically inserted into the page. Please read the **DYNAMIC IFRAMES** section below.
+* Iframes inserted dynamically into the body of the page. Please read the **DYNAMIC IFRAMES** section below.
 
 ###IFRAMES - SAME-ORIGIN POLICY
 For 'activity detection' within an iframe to work correctly, the content of the iframe must be from the same domain (Same-Origin Policy) as the parent page. This means the page within the iframes must be use the same protocol, host and port. Note that an iframe from a **subdomain** of the parent page is 'cross-site' and not 'Same-Origin'. 
