@@ -39,6 +39,13 @@ Iframes that are added to the page *AFTER* the page loads require an 'iframe rec
 
 If activity is not detected within an iframe, please check these pointers.
 
+**Did you load the right jquery-idleTimeout script?**
+
+Iframe detection requires one of 'iframes' scripts:
+* jquery-idleTimeout-iframes.min.js (best)
+* jquery-idleTimeout-iframes.js (good)
+* jquery-idleTimeout-for-testing.js (for testing only - not recommended for production sites)
+
 **Has the iframe been found and does it meet the same-origin policy?**
 
 How to check: the jquery-idleTimeout script adds one or two CSS classes to all 'found' iframes. View the source of the page and inspect the iframe html tag.
@@ -49,7 +56,7 @@ If an iframe does not have the 'jit-inspected' class, perhaps it was dynamically
 
 If an iframe has the 'cross-site' class, there are methods for 'relaxing' the same domain policy. Please read: http://en.wikipedia.org/wiki/Same-origin_policy
 
-**Dynamic Iframes - Iframes added after the page has loaded:**
+**Special Case - Dynamic Iframes - Iframes added after the page has loaded:**
 * Iframes within JQuery UI Dialogs (popups) should be automatically added to 'activity detection'.
 * Iframes added to the body of the page require an 'iframe recheck' function call. You will need to add this code to your page, *$.fn.idleTimeout().iframeRecheck();*, so that it runs *after* the function that adds the iframe.
 
