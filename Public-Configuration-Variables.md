@@ -1,6 +1,6 @@
-`//##############################`
-`//## Public Configuration Variables`
-`//##############################`
+    `//##############################`
+    `//## Public Configuration Variables`
+    `//##############################`
 `var defaults = {`
 `idleTimeLimit: 1200, // 'No activity' time limit in seconds. 1200 = 20 Minutes`
 `redirectUrl: '/logout', // redirect to this url on timeout logout. Set to "redirectUrl: false" to disable redirect`
