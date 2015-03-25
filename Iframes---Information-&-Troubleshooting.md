@@ -34,7 +34,7 @@ Iframes that are added to the page *AFTER* the page loads require an 'iframe rec
 **Example - Manual Iframe Recheck:**
 
 ````
-<input type="button" value="Insert New Iframe" onclick='$("#iframe_id").append("<iframe src=\"iframe-same-origin-child.html\"></iframe>");$.fn.idleTimeout().iframeRecheck();' \>
+<input type="button" value="Insert New Iframe" onclick='$("#iframe_id").append("<iframe src=\"iframe-same-origin-child.html\"></iframe>");$.fn.idleTimeout().iframeRecheck();' />
 ````
 
 ###TROUBLESHOOTING IFRAMES
@@ -54,13 +54,13 @@ How to check: the jquery-idleTimeout script adds one or two CSS classes to all '
 * All 'found' iframes have the CSS class, **'jit-inspected'**, added
 * Iframes that do NOT meet the Same-Origin policy also have the CSS class, **'cross-site'**, added
 
-If an iframe does not have the 'jit-inspected' class, perhaps it was dynamically inserted into the page, and you didn't call the 'iframe recheck' function after the insertion?
+If an iframe does not have the 'jit-inspected' class, perhaps it was dynamically inserted into the page, and you didn't call the **'iframe recheck'** function after the insertion? Please read the DYNAMIC IFRAMES section above.
 
 If an iframe has the 'cross-site' class, there are methods for 'relaxing' the same domain policy. Please read: http://en.wikipedia.org/wiki/Same-origin_policy
 
 **Special Case - Dynamic Iframes - Iframes added after the page has loaded:**
 * Iframes within JQuery UI Dialogs (popups) should be automatically added to 'activity detection'.
-* Iframes added to the body of the page require an 'iframe recheck' function call. You will need to add this code to your page, *$.fn.idleTimeout().iframeRecheck();*, so that it runs *after* the function that adds the iframe.
+* Iframes added to the body of the page require an **'iframe recheck'** function call. Please read the DYNAMIC IFRAMES section above.
 
 **Rare problem?** If multiple dynamic iframes are added in *rapid succession* to the body of the page, it's possible that some of iframes will be incorrectly detected as 'cross-site' by the jquery-idleTimeout script. You can demonstrate this issue by rapidly clicking the "Insert New Iframe - Same Domain" button at the bottom of the iframe demo page: http://jillelaine.github.io/jquery-idleTimeout/iframe-demo.html
 
