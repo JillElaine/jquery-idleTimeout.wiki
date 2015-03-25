@@ -16,6 +16,21 @@ Example:
 `<script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js" type="text/javascript"></script>`
 `<script src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.3/jquery-ui.min.js" type="text/javascript"></script>`
 
+Typically, all four scripts (jquery, jquery-ui, store, and jquery-idleTimeout) should be loaded on your site's main page or on your site's 'login' page. You do not need to load these scripts multiple times: loading them multiple times can create problems. 
+
+Use a browser like Mozilla Firefox with the developer Firebug addon to check that these four scripts are loaded and available on your page.
+
+###JQUERY-IDLETIMEOUT SCRIPT CALLED?
+Typically, you would call the jquery-idleTimeout script in a 'document ready' function on your main or login page. You do not need to call idleTimeout multiple times. Once it's loaded, it should be available. Use something like Firefox and Firebug to check.
+
+Example:
+
+`  $(document).ready(function () {`
+    `$(document).idleTimeout({`
+      `redirectUrl:  '/logout' // redirect to this url. Set this value to YOUR site's logout page.`
+    `});`
+  `});`
+
 ###IFRAMES NOT WORKING?
 Please read the iframes wiki page for help with iframes:
 https://github.com/JillElaine/jquery-idleTimeout/wiki/Iframes---Information-&-Troubleshooting
