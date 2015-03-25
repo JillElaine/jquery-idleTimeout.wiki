@@ -17,7 +17,7 @@ Required - load before jquery-idleTimeout
 
 JQuery core and JQuery UI may be loaded from [Google's hosted libraries](https://developers.google.com/speed/libraries/devguide#jquery).
 
-Example:
+**Example - Google Hosted Libraries:**
 
     <script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js" type="text/javascript"></script>
     <script src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.3/jquery-ui.min.js" type="text/javascript"></script>
@@ -30,6 +30,7 @@ Use a browser like Mozilla Firefox with the developer Firebug addon to check tha
 Typically, you would call the jquery-idleTimeout script in a '[document ready](http://learn.jquery.com/using-jquery-core/document-ready/)' function on your main or login page. You do not need to call jquery-idleTimeout multiple times. Once it's loaded, it should be available. Use something like Firefox and Firebug to check.
 
 **Document Ready Example:**
+
     $(document).ready(function () {
       $(document).idleTimeout({
         redirectUrl:  '/logout' // redirect to this url. Set this value to YOUR site's logout page.
@@ -37,7 +38,7 @@ Typically, you would call the jquery-idleTimeout script in a '[document ready](h
     });
 
 ###IDLE TIMEOUT REDIRECTS TO '404 PAGE NOT FOUND'?
-Note that you **must** include and set the public configuration variable, *redirectUrl*, to your site's logout or redirect page in the 'document ready' function. If you receive a '404 Page Not Found' at timeout, it is likely because this variable was not correctly configured.
+Note that you **must** include and set the public configuration variable, *redirectUrl*, to your site's logout or redirect page in the '[document ready](http://learn.jquery.com/using-jquery-core/document-ready/)' function. If you receive a '404 Page Not Found' at timeout, it is likely because this variable was not correctly configured.
 
 For more information on variables, please read the [Public Configuration Variables](https://github.com/JillElaine/jquery-idleTimeout/wiki/Public-Configuration-Variables) wiki page.
 
