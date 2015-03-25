@@ -13,6 +13,7 @@ Note that the 'mousemove' event adds some overhead to the function as it fires m
 You can learn more about events at [Mozilla's Event Reference](https://developer.mozilla.org/en-US/docs/Web/Events) and whether a browser correctly detects events (or not) at [Quirksmode](http://www.quirksmode.org/dom/events/).
 
 **Variable Syntax**
+
 Syntax - **variableName: variableValue**
 
 If more than one variable is listed in the 'document ready' function, you must put a comma at the end of each **variableName: variableValue** combination except the last combination in the list.
