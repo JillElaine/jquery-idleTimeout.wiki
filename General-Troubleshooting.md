@@ -4,6 +4,9 @@ Many issues may be resolved by understanding how the script works. Please load t
 
 One way to do this is to use Mozilla Firefox https://www.mozilla.org/en-US/firefox/new/ with the Firebug addon: http://getfirebug.com/ Jquery-idleTimeout-for-testing.js includes iframe functionality and is heavily commented. You can learn quite a bit by reading the code.
 
+###TYPO OR CODE SYNTAX PROBLEM?
+Many issues can be traced to a typo, misspelling, missing semi-colon, or code syntax problem. If you've been staring at the code for a while and can't find the problem, get a friend to look or try again in the morning: a fresh pair of eyes is good!
+
 ###DEPENDENCIES MET?
 Required - load before jquery-idleTimeout 
 * JQuery version 1.7 or newer
