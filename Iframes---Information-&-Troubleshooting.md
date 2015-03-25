@@ -40,11 +40,12 @@ Iframes that are added to the page *AFTER* the page loads require an 'iframe rec
 If activity is not detected within an iframe, please check these pointers.
 
 **Has the iframe been found and does it meet the same-origin policy?**
-How to check: the jquery-idleTimeout script adds one or two CSS classes to all 'found' iframes. View the source of the page and inspect the iframe html tag.
-* All 'found' iframes have the CSS class, **'jit-inspected'**, added. 
-* Iframes that do NOT meet the same-origin policy also have the CSS class, **'cross-site'**, added.
 
-If an iframe does not have the 'jit-inspected' class, perhaps it was dynamically inserted into the page, and you didn't call the 'iframe recheck' function after the insertion? See below.
+How to check: the jquery-idleTimeout script adds one or two CSS classes to all 'found' iframes. View the source of the page and inspect the iframe html tag.
+* All 'found' iframes have the CSS class, **'jit-inspected'**, added
+* Iframes that do NOT meet the same-origin policy also have the CSS class, **'cross-site'**, added
+
+If an iframe does not have the 'jit-inspected' class, perhaps it was dynamically inserted into the page, and you didn't call the 'iframe recheck' function after the insertion?
 
 If an iframe has the 'cross-site' class, there are methods for 'relaxing' the same domain policy. Please read: http://en.wikipedia.org/wiki/Same-origin_policy
 
@@ -52,9 +53,9 @@ If an iframe has the 'cross-site' class, there are methods for 'relaxing' the sa
 * Iframes within JQuery UI Dialogs (popups) should be automatically added to 'activity detection'.
 * Iframes added to the body of the page require an 'iframe recheck' function call. You will need to add this code to your page, *$.fn.idleTimeout().iframeRecheck();*, so that it runs *after* the function that adds the iframe.
 
-If multiple dynamic iframes are added in rapid succession to the body of the page, it's possible that some of iframes will be incorrectly detected by the jquery-idleTimeout script. You can demonstrate this issue by rapidly clicking the "Insert New Iframe - Same Domain" button at the bottom of the iframe demo page: http://jillelaine.github.io/jquery-idleTimeout/iframe-demo.html
+**Rare problem?** If multiple dynamic iframes are added in *rapid succession* to the body of the page, it's possible that some of iframes will be incorrectly detected as 'cross-site' by the jquery-idleTimeout script. You can demonstrate this issue by rapidly clicking the "Insert New Iframe - Same Domain" button at the bottom of the iframe demo page: http://jillelaine.github.io/jquery-idleTimeout/iframe-demo.html
 
-If you experience this particular problem on your site, please open an issue!
+If you experience this particular problem on *your site*, please open an issue!
 
 ###CLOSED IFRAME ISSUES
 Iframe functionality and enhancement was added after two issues were submitted.
