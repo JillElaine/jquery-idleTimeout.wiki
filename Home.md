@@ -28,6 +28,8 @@ Next call the jquery-idleTimeout script in a '[document ready](http://learn.jque
     });
   });
 ```
+Information on all the public configuration variables here: https://github.com/JillElaine/jquery-idleTimeout/wiki/Public-Configuration-Variables
+
 To create a demo test page on your site, copy & paste the example.html code into a page on your site.
 https://github.com/JillElaine/jquery-idleTimeout/blob/master/example.html
 
