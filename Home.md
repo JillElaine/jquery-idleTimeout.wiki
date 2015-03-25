@@ -1,6 +1,9 @@
 ###REQUEST FOR INPUT
 If you have a suggestion, question or problem, please submit an issue or send an email. Your feedback is appreciated.
 
+###WIKI PAGES
+Please read all the jquery-idleTimeout Wiki Pages. Note the wiki navigation on the right.
+
 ###HOW IT WORKS
 The best way to understand how the idleTimeout script works is to load the *[jquery-idleTimeout-for-testing.js](https://github.com/JillElaine/jquery-idleTimeout/blob/master/jquery-idleTimeout-for-testing.js)* on your site, and watch the console debug log. One way to do this is to use [Mozilla Firefox](https://www.mozilla.org/en-US/firefox/new/) with the Firebug web developer addon: http://getfirebug.com/ 
 
