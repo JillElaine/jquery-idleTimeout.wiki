@@ -10,13 +10,13 @@ The best way to understand how the idleTimeout script works is to load the *[jqu
 **Dependencies**
 * JQuery core version 1.7 or newer
 * JQuery UI version 1.9 or newer
-* https://github.com/marcuswestin/store.js - version 1.3.4 or newer
+* store.js - https://github.com/marcuswestin/store.js - version 1.3.4 or newer
 
 Load the three scripts listed above before you load one of the jquery-idleTimeout scripts. Choose the best jquery-idleTimeout script for your situation. You may choose to load JQuery core and JQuery UI from [Google's Hosted Libraries](https://developers.google.com/speed/libraries/devguide#jquery).
 
-Next call the jquery-idleTimeout script in '[document ready](http://learn.jquery.com/using-jquery-core/document-ready/)' function. Set the jquery-idleTimeout configuration variable, 'redirectUrl', to your site's logout page. This is the only variable you must set: all other variables may be left at their default values.
+Next call the jquery-idleTimeout script in a '[document ready](http://learn.jquery.com/using-jquery-core/document-ready/)' function. Set the jquery-idleTimeout configuration variable, *'redirectUrl'*, to your site's logout page. This is the only variable you must set: all other variables may be left at their default values.
 
-Example 'document ready' - run with jquery-idleTimeout defaults:
+**Example 'document ready':**
 
 ```Javascript
   $(document).ready(function () {
@@ -25,6 +25,8 @@ Example 'document ready' - run with jquery-idleTimeout defaults:
     });
   });
 ```
+To create a demo test page on your site, copy & paste the example.html code into a page on your site.
+https://github.com/JillElaine/jquery-idleTimeout/blob/master/example.html
 
 ###PROBLEMS?
 Please read the [GENERAL TROUBLESHOOTING](https://github.com/JillElaine/jquery-idleTimeout/wiki/General-Troubleshooting) and [IFRAMES INFORMATION & TROUBLESHOOTING](https://github.com/JillElaine/jquery-idleTimeout/wiki/Iframes---Information-&-Troubleshooting) pages.
