@@ -16,13 +16,15 @@ Load the three scripts listed above before you load one of the jquery-idleTimeou
 
 Next call the jquery-idleTimeout script in '[document ready](http://learn.jquery.com/using-jquery-core/document-ready/)' function. Set the jquery-idleTimeout configuration variable, 'redirectUrl', to your site's logout page. This is the only variable you must set: all other variables may be left at their default values.
 
-Example - run with jquery-idleTimeout defaults:
+Example 'document ready' - run with jquery-idleTimeout defaults:
 
-`  $(document).ready(function () {`
-    `$(document).idleTimeout({`
-      `redirectUrl:  '/logout' // redirect to this url. Set this value to YOUR site's logout page.`
-    `});`
-  `});`
+```Javascript
+  $(document).ready(function () {
+    $(document).idleTimeout({
+      redirectUrl:  '/logout' // redirect to this url. Set this value to YOUR site's logout page.
+    });
+  });
+```
 
 ###PROBLEMS?
 Please read the [GENERAL TROUBLESHOOTING](https://github.com/JillElaine/jquery-idleTimeout/wiki/General-Troubleshooting) and [IFRAMES INFORMATION & TROUBLESHOOTING](https://github.com/JillElaine/jquery-idleTimeout/wiki/Iframes---Information-&-Troubleshooting) pages.
