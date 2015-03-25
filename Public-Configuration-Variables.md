@@ -1,10 +1,18 @@
-Below is a list of the **default** public configuration variables. If you want to modify the default values of these variables, you may include any or all of these variables in your '[document ready](http://learn.jquery.com/using-jquery-core/document-ready/)' function when you call the jquery-idleTimeout script. 
+Below is a list of the **default** public configuration variables. If you want to modify the default values of these variables, you may include any or all of these variables in your '[document ready](http://learn.jquery.com/using-jquery-core/document-ready/)' function when you call the jquery-idleTimeout script.
 
-Note that you **must** include and set the *redirectUrl* to your site's logout or redirect page in the 'document ready' function. If you receive a '404 Page Not Found' at timeout, it is likely because this variable was not correctly configured.
+Note that you **must** include and set the *redirectUrl* to your site's logout or redirect page in the 'document ready' function. If you receive a "404 Page Not Found" at timeout, it is likely because this variable was not correctly configured.
 
 All user messages may be translated to your desired language via the variables, such as the 'warning dialog' text.
 
-'Timer' variables, such as *idleTimeLimit*, are in seconds.
+The *activityEvents* variable is a string of event names, such as 'click wheel mousemove'. The default setting for *activityEvents*, 'click keypress scroll wheel mousewheel mousemove', covers most common keyboard and mouse events. 
+
+Each event name must be separated by one space. Note that the 'mousemove' event adds some overhead to the function as it fires multiple times for even small mouse movements. And [some browsers](https://github.com/JillElaine/jquery-idleTimeout/issues/13) may detect the 'mousemove' event even when the mouse has not moved. 
+
+You can learn more about events at [Mozilla's Event Reference](https://developer.mozilla.org/en-US/docs/Web/Events) and whether a browser correctly detects events (or not) at [Quirksmode](http://www.quirksmode.org/dom/events/).
+
+String variables, such as user messages, *activityEvents* and *redirectUrl*,  must be enclosed within single quotation marks.
+
+Timer variables, such as *idleTimeLimit*, are in seconds and should **not** be enclosed in quotation marks.
 
 Please note that all variables are case-sensitive and must be spelled correctly. If you have problems, please check for typos, spelling errors and missing commas
 
