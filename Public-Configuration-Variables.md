@@ -2,8 +2,8 @@
     //## Public Configuration Variables
     //##############################
     var defaults = {
-    idleTimeLimit: 1200, // 'No activity' time limit in seconds. 1200 = 20 Minutes
-    redirectUrl: '/logout', // redirect to this url on timeout logout. Set to "redirectUrl: false" to disable     redirect
+      idleTimeLimit: 1200, // 'No activity' time limit in seconds. 1200 = 20 Minutes
+      redirectUrl: '/logout', // redirect to this url on timeout logout. Set to "redirectUrl: false" to disable     redirect
     // optional custom callback to perform before logout
     customCallback: false, // set to false for no customCallback
     // customCallback: function () { // define optional custom js function
