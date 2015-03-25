@@ -1,8 +1,8 @@
-Below is a list of the **default** public configuration variables. If you want to modify the default values of these variables, you may include any or all of these variables in your '[document ready](http://learn.jquery.com/using-jquery-core/document-ready/)' function when you call the jquery-idleTimeout script.
+Below is a list of the public configuration variables and their **default** values. If you want to modify the default values of these variables, you may include any or all of these variables in your '[document ready](http://learn.jquery.com/using-jquery-core/document-ready/)' function when you call the jquery-idleTimeout script.
 
-Note that you **must** include and set the *redirectUrl* to your site's logout or redirect page in the 'document ready' function. If you receive a "404 Page Not Found" at timeout, it is likely because this variable was not correctly configured.
+Note that you **must** include and set the *redirectUrl* variable to your site's logout or redirect page in the 'document ready' function. If you receive a "404 Page Not Found" at timeout, it is likely because this variable was not correctly configured.
 
-All user messages may be translated to your desired language via the variables, such as the 'warning dialog' text.
+All user messages may be translated to your desired language via the configuration variables, such as the 'warning dialog' text.
 
 The *activityEvents* variable is a string of event names, such as 'click wheel mousemove'. The default setting for *activityEvents*, 'click keypress scroll wheel mousewheel mousemove', covers most common keyboard and mouse events. 
 
@@ -25,7 +25,7 @@ Please note that all variables are case-sensitive and must be spelled correctly.
       // optional custom callback to perform before logout
       customCallback: false, // set to false for no customCallback
       // customCallback: function () { // define optional custom js function
-      // perform custom action before logout
+        // perform custom action before logout
       // },
 
       // configure which activity events to detect
