@@ -6,6 +6,9 @@ The best way to understand how the idleTimeout script works is to load the jquer
 
 Jquery-idleTimeout-for-testing.js includes iframe functionality and is heavily commented. You can learn quite a bit just by reading the code.
 
+###PROBLEMS?
+Please read the [GENERAL TROUBLESHOOTINS](https://github.com/JillElaine/jquery-idleTimeout/wiki/General-Troubleshooting) and [IFRAMES INFORMATION & TROUBLESHOOTING](https://github.com/JillElaine/jquery-idleTimeout/wiki/Iframes---Information-&-Troubleshooting) pages.
+
 ###ABOUT
 The original script was philpalmieri's jquery-idleTimeout, but it did not have activity detection across multiple windows & tabs. A request to add this functionality was submitted, and the response from nestoru suggested the use of marcuswestin's store.js. https://github.com/philpalmieri/jquery-idleTimeout/issues/2#issuecomment-20855442 
 
