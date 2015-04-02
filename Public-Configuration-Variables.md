@@ -26,7 +26,9 @@ String variables, such as user messages, *activityEvents* and *redirectUrl*,  mu
 
 Timer variables are in seconds, such as *idleTimeLimit*, and are numbers and should **not** be enclosed in quotation marks.
 
-Please note that all variables are case-sensitive and must be spelled correctly. If you have problems, please check for typos, spelling errors and missing commas.
+Boolean variables (true or false) or Code variables should not be enclosed in single quotation marks.
+
+Please note that all variables are **case-sensitive** and must be spelled correctly. If you have problems, please check for typos, spelling errors and missing commas.
 
 **idleCheckHeartbeat Variable**
 
@@ -34,21 +36,21 @@ This variable controls how many seconds between 'polling' functions, such as che
 
 **customCallback Variable**
 
-If you want custom function(s) to occur before user logout, user the customCallback variable.
+If you want custom function(s) to occur before user logout, user the `customCallback` variable.
 Example:
-`customCallback:    function () {    `
-  `// define custom js functions here`
+`customCallback: function () {`
+  `// define custom js function(s) here`
 `}`
 
 **activityEvents Variable**
 
-The *activityEvents* variable is a string of event names. The default setting for *activityEvents* is *'click keypress scroll wheel mousewheel mousemove'* and covers most common keyboard and mouse events. Each event name must be separated by one space.
+The `activityEvents` variable is a string of event names. The default setting for `activityEvents` is *'click keypress scroll wheel mousewheel mousemove'* which covers most common keyboard and mouse events. Each event name must be separated by one space.
 
 Note that the 'mousemove' event adds some overhead to the function as it fires multiple times on even small mouse movements. And [some browsers](https://github.com/JillElaine/jquery-idleTimeout/issues/13) may detect the 'mousemove' event even when the mouse has not moved. 
 
 You can learn more about events at [Mozilla's Event Reference](https://developer.mozilla.org/en-US/docs/Web/Events) and whether a browser correctly detects events (or not) at [Quirksmode](http://www.quirksmode.org/dom/events/).
 
-**Public Configuration Variables & Their Default Values**
+**Public Configuration Variables: Default Value, Type & Information**
 
 * redirectUrl: '/logout' - String or Boolean false - redirect to this url on logout. Set to "redirectUrl: false" to disable redirect
 * idleTimeLimit: 1200 - Number - 'No activity' time limit in seconds. 1200 = 20 Minutes
