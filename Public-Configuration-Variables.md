@@ -2,7 +2,43 @@ Below is a list of the public configuration variables and their **default** valu
 
 Note that you **must** include and set the *redirectUrl* variable to your site's logout or redirect page in the 'document ready' function. If you receive a "404 Page Not Found" at timeout, it is likely because this variable was not correctly configured.
 
+**Translate Displayed Text**
+
 All user messages may be translated to your desired language via the configuration variables, such as the 'warning dialog' text.
+
+**Configuration Variable Syntax**
+
+Syntax - **variableName: variableValue**
+
+If more than one variable is listed in the 'document ready' function, you must put a comma at the end of each **variableName: variableValue** combination _except_ the last combination in the list.
+
+**Example - 'Document Ready' Multiple Variables**
+```Javascript
+  $(document).ready(function () {
+    $(document).idleTimeout({
+      redirectUrl:  '/logout',      // trailing comma
+      idleTimeLimit: 1200,          // trailing comma
+      sessionKeepAliveTimer: false  // NO trailing comma - last one in the list
+    });
+  });
+```
+String variables, such as user messages, *activityEvents* and *redirectUrl*,  must be enclosed within single quotation marks.
+
+Timer variables are in seconds, such as *idleTimeLimit*, and are numbers and should **not** be enclosed in quotation marks.
+
+Please note that all variables are case-sensitive and must be spelled correctly. If you have problems, please check for typos, spelling errors and missing commas.
+
+**idleCheckHeartbeat Variable**
+
+This variable controls how many seconds between 'polling' functions, such as checks for user inactivity & logouts. The default is 2 (seconds). A longer time between polls reduces overhead but will make the plugin less 'snappy'.
+
+**customCallback Variable**
+
+If you want custom function(s) to occur before user logout, user the customCallback variable.
+Example:
+`customCallback:    function () {    `
+  `// define custom js functions here`
+`}`
 
 **activityEvents Variable**
 
@@ -12,59 +48,20 @@ Note that the 'mousemove' event adds some overhead to the function as it fires m
 
 You can learn more about events at [Mozilla's Event Reference](https://developer.mozilla.org/en-US/docs/Web/Events) and whether a browser correctly detects events (or not) at [Quirksmode](http://www.quirksmode.org/dom/events/).
 
-**Variable Syntax**
+**Public Configuration Variables & Their Default Values**
 
-Syntax - **variableName: variableValue**
-
-If more than one variable is listed in the 'document ready' function, you must put a comma at the end of each **variableName: variableValue** combination except the last combination in the list.
-
-**Example - 'Document Ready' Multiple Variables**
-```Javascript
-  $(document).ready(function () {
-    $(document).idleTimeout({
-      idleTimeLimit: 1200,          // trailing comma
-      redirectUrl:  '/logout',      // trailing comma
-      sessionKeepAliveTimer: false  // NO trailing comma - last one in the list
-    });
-  });
-```
-String variables, such as user messages, *activityEvents* and *redirectUrl*,  must be enclosed within single quotation marks.
-
-Timer variables, such as *idleTimeLimit*, are in seconds and should **not** be enclosed in quotation marks.
-
-Please note that all variables are case-sensitive and must be spelled correctly. If you have problems, please check for typos, spelling errors and missing commas.
-
-    //##############################
-    //## Public Configuration Variables
-    //##############################
-    var defaults = {
-      idleTimeLimit: 1200, // 'No activity' time limit in seconds. 1200 = 20 Minutes
-      redirectUrl: '/logout', // redirect to this url on timeout logout. Set to "redirectUrl: false" to disable     redirect
-      // optional custom callback to perform before logout
-      customCallback: false, // set to false for no customCallback
-      // customCallback: function () { // define optional custom js function
-        // perform custom action before logout
-      // },
-
-      // configure which activity events to detect
-      // http://www.quirksmode.org/dom/events/
-      // https://developer.mozilla.org/en-US/docs/Web/Reference/Events
-      activityEvents: 'click keypress scroll wheel mousewheel mousemove', // separate each event with a space
-      
-      // warning dialog box configuration
-      enableDialog: true, // set to false for logout without warning dialog
-      dialogDisplayLimit: 180, // time to display the warning dialog before logout (and optional callback) in seconds. 180 = 3 Minutes
-      dialogTitle: 'Session Expiration Warning', // also displays on browser title bar
-      dialogText: 'Because you have been inactive, your session is about to expire.',
-      dialogTimeRemaining: 'Time remaining',
-      dialogStayLoggedInButton: 'Stay Logged In',
-      dialogLogOutNowButton: 'Log Out Now',
-      
-      // error message
-      errorAlertMessage: 'Please disable "Private Mode", or upgrade to a modern browser. Or perhaps a dependent file missing. Please see: https://github.com/marcuswestin/store.js',
-      
-      // server-side session keep-alive timer
-      sessionKeepAliveTimer: 600, // Ping the server at this interval in seconds. 600 = 10 Minutes
-      // sessionKeepAliveTimer: false, // Set to false to disable pings
-      sessionKeepAliveUrl: window.location.href // set URL to ping - does not apply if sessionKeepAliveTimer: false
-    }
+* redirectUrl: '/logout' - redirect to this url on logout. Set to "redirectUrl: false" to disable redirect
+* idleTimeLimit: 1200 - 'No activity' time limit in seconds. 1200 = 20 Minutes
+* idleCheckHeartbeat: 2 - Frequency to check for idle timeouts in seconds
+* customCallback: false - optional custom callback to perform before logout
+* activityEvents: 'click keypress scroll wheel mousewheel mousemove' - separate each event with a space
+* enableDialog: true - set to false for logout without warning dialog
+* dialogDisplayLimit: 180 - Time to display the warning dialog before logout in seconds. 180 = 3 Minutes
+* dialogTitle: 'Session Expiration Warning' - also displays on browser title bar
+* dialogText: 'Because you have been inactive, your session is about to expire.'
+* dialogTimeRemaining: 'Time remaining'
+* dialogStayLoggedInButton: 'Stay Logged In'
+* dialogLogOutNowButton: 'Log Out Now'
+* errorAlertMessage: 'Please disable "Private Mode", or upgrade to a modern browser. Or perhaps a dependent file missing. Please see: https://github.com/marcuswestin/store.js' - error message if https://github.com/marcuswestin/store.js not enabled
+* sessionKeepAliveTimer: 600 - ping the server at this interval in seconds. 600 = 10 Minutes. Set to false to disable pings
+* sessionKeepAliveUrl: window.location.href - set URL to ping - does not apply if sessionKeepAliveTimer: false
