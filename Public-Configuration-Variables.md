@@ -1,6 +1,6 @@
 Below is a list of the public configuration variables and their **default** values. If you want to modify the default values of these variables, you may include any or all of these variables in your '[document ready](http://learn.jquery.com/using-jquery-core/document-ready/)' function when you call the jquery-idleTimeout script.
 
-Note that you **must** include and set the *redirectUrl* variable to your site's logout or redirect page in the 'document ready' function. If you receive a "404 Page Not Found" at timeout, it is likely because this variable was not correctly configured.
+Note that you **must** include and set the `redirectUrl` variable to your site's logout or redirect page in the 'document ready' function. If you receive a "404 Page Not Found" at timeout, it is likely because this variable was not correctly configured.
 
 **Translate Displayed Text**
 
