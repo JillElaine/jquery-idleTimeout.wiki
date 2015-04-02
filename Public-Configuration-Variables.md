@@ -52,18 +52,18 @@ You can learn more about events at [Mozilla's Event Reference](https://developer
 
 **Public Configuration Variables: Default Value, Type & Information**
 
-* redirectUrl: '/logout' - String or Boolean false - redirect to this url on logout. Set to "redirectUrl: false" to disable redirect
-* idleTimeLimit: 1200 - Number - 'No activity' time limit in seconds. 1200 = 20 Minutes
-* idleCheckHeartbeat: 2 - Number - Frequency to check for idle timeouts in seconds
-* customCallback: false - Boolean false or JS Code - optional custom callback to perform before logout
-* activityEvents: 'click keypress scroll wheel mousewheel mousemove' - String - separate each event with a space
-* enableDialog: true - Boolean - set to false for logout without warning dialog
-* dialogDisplayLimit: 180 - Number - Time to display the warning dialog before logout in seconds. 180 = 3 Minutes
-* dialogTitle: 'Session Expiration Warning' - String - also displays on browser title bar
-* dialogText: 'Because you have been inactive, your session is about to expire.' - String
-* dialogTimeRemaining: 'Time remaining' - String
-* dialogStayLoggedInButton: 'Stay Logged In' - String
-* dialogLogOutNowButton: 'Log Out Now' - String
-* errorAlertMessage: 'Please disable "Private Mode", or upgrade to a modern browser. Or perhaps a dependent file missing. Please see: https://github.com/marcuswestin/store.js' - String - error message if https://github.com/marcuswestin/store.js not enabled
-* sessionKeepAliveTimer: 600 - Number or Boolean false - ping the server at this interval in seconds. 600 = 10 Minutes. Set to false to disable pings
-* sessionKeepAliveUrl: window.location.href - Code, String or Boolean false - set URL to ping - does not apply if sessionKeepAliveTimer: false
+* `redirectUrl`: '/logout' - String or Boolean false - redirect to this url on logout. Set to "redirectUrl: false" to disable redirect
+* `idleTimeLimit`: 1200 - Number - 'No activity' time limit in seconds. 1200 = 20 Minutes
+* `idleCheckHeartbeat`: 2 - Number - Frequency to check for idle timeouts in seconds
+* `customCallback`: false - Boolean false or JS Code - optional custom callback to perform before logout
+* `activityEvents`: 'click keypress scroll wheel mousewheel mousemove' - String - separate each event with a space
+* `enableDialog`: true - Boolean - set to false for logout without warning dialog
+* `dialogDisplayLimit`: 180 - Number - Time to display the warning dialog before logout in seconds. 180 = 3 Minutes
+* `dialogTitle`: 'Session Expiration Warning' - String - also displays on browser title bar
+* `dialogText`: 'Because you have been inactive, your session is about to expire.' - String
+* `dialogTimeRemaining`: 'Time remaining' - String
+* `dialogStayLoggedInButton`: 'Stay Logged In' - String
+* `dialogLogOutNowButton`: 'Log Out Now' - String
+* `errorAlertMessage`: 'Please disable "Private Mode", or upgrade to a modern browser. Or perhaps a dependent file missing. Please see: https://github.com/marcuswestin/store.js' - String - error message if https://github.com/marcuswestin/store.js not enabled
+* `sessionKeepAliveTimer`: 600 - Number or Boolean false - ping the server at this interval in seconds. 600 = 10 Minutes. Set to false to disable pings
+* `sessionKeepAliveUrl`: window.location.href - Code, String or Boolean false - set URL to ping
