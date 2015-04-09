@@ -41,4 +41,9 @@ The original script was *philpalmieri's* jquery-idleTimeout, but it did not have
 
 Later, *josebalius* created a fork of *philpalmieri's* that included the use of *marcuswestin's* store.js. The *JillElaine* version of the jquery-idleTimeout script was forked from the *josebalius* version and includes additional functionality.
 
+###DEVELOPER GOALS
+* Provide easy-to-understand, usable code that helps others learn
+* Ongoing improvement of the code
+* Continuous knowledge uptake
+
 **Couldn't have done it without GitHub's Community. Thanks for all the help & support.**
