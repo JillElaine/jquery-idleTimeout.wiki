@@ -1,5 +1,7 @@
 ###NOT WORKING AS EXPECTED?
 
+If you have problems and your issue is not addressed here or on the [Iframes wiki page](https://github.com/JillElaine/jquery-idleTimeout/wiki/Iframes---Information-&-Troubleshooting), please open an [issue](https://github.com/JillElaine/jquery-idleTimeout/issues) or send an email to the developer.
+
 Many issues may be resolved by understanding how the script works. Please load the *[jquery-idleTimeout-for-testing.js](https://github.com/JillElaine/jquery-idleTimeout/blob/master/jquery-idleTimeout-for-testing.js)* on your site, and watch the console debug log. 
 
 One way to do this is to use [Mozilla Firefox](https://www.mozilla.org/en-US/firefox/new/) with the Firebug addon: http://getfirebug.com/ 
