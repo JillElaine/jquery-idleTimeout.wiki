@@ -40,9 +40,11 @@ This variable controls how many seconds between 'polling' functions, such as che
 
 If you want custom function(s) to occur before user logout, user the `customCallback` variable.
 Example:
-`customCallback: function () {`
-  `// define custom js function(s) here`
-`}`
+```
+customCallback: function () {
+  // define custom js function(s) here
+}
+```
 
 **`activityEvents` Variable**
 
