@@ -30,7 +30,7 @@ Boolean variable values (true or false) or Code variable values should **not** b
 
 Please note that all variable names are **case-sensitive** and must be spelled correctly. If you have problems, please check for typos, spelling errors and missing commas in your runtime configuration.
 
-**DETAILS OF SOME OF THE VARIABLE**
+**DETAILS OF A FEW OF THE VARIABLES**
 
 **`idleCheckHeartbeat` Variable**
 
