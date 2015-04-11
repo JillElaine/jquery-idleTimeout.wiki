@@ -4,7 +4,9 @@ Please read all the jquery-idleTimeout Wiki Pages. Note the wiki navigation on t
 ###WHY USE THIS PLUGIN
 Websites that track the 'idleness' (inactivity) of a user should track the user's activity within **all** the user's open windows and tabs. 
 
-Imagine the situation where a user is forcibly 'logged out' on one tab (due to inactivity on that one tab) and, meanwhile, the user (who has not been notified of the forcible logout) is busily working on a complex online form on **a different** tab within the same site. When this poor user finishes the form, it cannot be submitted because the user has been logged out! Arrgh!
+Imagine the situation where a user is forcibly 'logged out' (the user's 'logged in' cookie is deleted) on one tab due to inactivity on that one tab.
+
+Meanwhile, the user (who is not aware of the forcible logout) is busily working on a complex online form on **a different** tab within the same site. When this poor user finishes the form, it cannot be submitted because the user has been logged out! Arrgh!
 
 To prevent this situation, all open windows and tabs within the same site must stay in synch. A user's activity anywhere within the site must be tracked. If the user is truly inactive everywhere, a warning notice should appear on all windows and tabs before the forcible logout of the user. This plugin keeps a site's windows and tabs in synch thanks to another plugin, [store.js](https://github.com/marcuswestin/store.js).
 
