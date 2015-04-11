@@ -8,7 +8,11 @@ Imagine the situation where a user has several tabs open. And because of inactiv
 
 Meanwhile, the user (who is not aware of the forcible logout) is busily working on a complex online form on **a different** tab within the same site. When this poor user finishes the form, it cannot be submitted because the user has been logged out! Arrgh!
 
-To prevent this situation, all the user's open windows and tabs within the same site must stay in synch. A user's activity anywhere within the site must be tracked. If the user is truly inactive everywhere, a warning notice should appear on all windows and tabs before the forcible logout of the user. This plugin keeps a site's windows and tabs in synch thanks to another plugin, [store.js](https://github.com/marcuswestin/store.js).
+To prevent this situation, all the user's open windows and tabs within the same site must stay in synch. A user's activity on any window or tab within the site must be tracked. 
+
+If the user is truly inactive everywhere within the site, a warning notice should appear on all windows and tabs before the forcible logout of the user. 
+
+This plugin keeps a site's windows and tabs in synch thanks to another plugin, [store.js](https://github.com/marcuswestin/store.js).
 
 ###USAGE
 **Dependencies**
