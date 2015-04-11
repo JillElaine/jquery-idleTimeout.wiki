@@ -35,8 +35,8 @@ Do you have the correct paths to the loaded scripts? View the HEAD section of pa
 
 **Example - Load store.js and jquery-idleTimeout scripts**
 
-    <script src="javascripts/store.js" type="text/javascript"></script>
-    <script src="javascripts/jit-test-iframes-2.js" type="text/javascript"></script>
+    <script src="javascripts/store.min.js" type="text/javascript"></script>
+    <script src="javascripts/jquery-idleTimeout.min.js" type="text/javascript"></script>
 
 ###JQUERY-IDLETIMEOUT SCRIPT CALLED?
 Typically, you would call the jquery-idleTimeout script in a '[document ready](http://learn.jquery.com/using-jquery-core/document-ready/)' function on your main or login page. You do not need to call jquery-idleTimeout multiple times. Once it's loaded, it should be available. Use something like Firefox and Firebug to check.
