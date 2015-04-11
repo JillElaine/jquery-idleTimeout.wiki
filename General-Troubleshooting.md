@@ -31,7 +31,7 @@ Typically, all four scripts (jquery core, jquery-ui, store, and jquery-idleTimeo
 Use a browser like Mozilla Firefox with the developer Firebug addon to check that these four scripts are loaded and available on your page.
 
 ###ALL REQUIRED SCRIPTS LOADED?
-Do you have the correct paths to the loaded scripts? View the HEAD section of page 'source', and look for the <script>...</script> tags. The links within the <script> tags should go to the correct script. If the links don't work correctly, perhaps the 'path' is incorrect?
+Do you have the correct paths to the loaded scripts? View the HEAD section of page 'source', and look for the `<script>...</script>` tags. The links within the <script> tags should go to the correct script. If the links don't work correctly, perhaps the 'path' is incorrect?
 
 ###JQUERY-IDLETIMEOUT SCRIPT CALLED?
 Typically, you would call the jquery-idleTimeout script in a '[document ready](http://learn.jquery.com/using-jquery-core/document-ready/)' function on your main or login page. You do not need to call jquery-idleTimeout multiple times. Once it's loaded, it should be available. Use something like Firefox and Firebug to check.
