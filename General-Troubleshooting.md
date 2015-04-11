@@ -1,4 +1,4 @@
-###NOT WORKING AS EXPECTED?
+####NOT WORKING AS EXPECTED?
 
 If you have problems and your issue is not addressed here or on the [Iframes wiki page](https://github.com/JillElaine/jquery-idleTimeout/wiki/Iframes---Information-&-Troubleshooting), please open an [issue](https://github.com/JillElaine/jquery-idleTimeout/issues) or send an email to the developer.
 
@@ -8,12 +8,12 @@ One way to do this is to use [Mozilla Firefox](https://www.mozilla.org/en-US/fir
 
 *Jquery-idleTimeout-for-testing.js* includes iframe functionality and is heavily commented. You can learn quite a bit by reading the [code](https://github.com/JillElaine/jquery-idleTimeout/blob/master/jquery-idleTimeout-for-testing.js).
 
-###TYPO OR CODE SYNTAX PROBLEM?
+####TYPO OR CODE SYNTAX PROBLEM?
 Many issues can be traced to a typo, misspelling, missing semi-colon or comma, or other code syntax problem. The [Public Configuration Variables](https://github.com/JillElaine/jquery-idleTimeout/wiki/Public-Configuration-Variables) are case-sensitive and must be spelled correctly.
 
 If you've been staring at the code for a while and can't find the problem, get a friend to look, or try again in the morning: a fresh pair of eyes is good!
 
-###DEPENDENCIES MET?
+####DEPENDENCIES MET?
 Required - load _before_ jquery-idleTimeout. Make sure you have the right version.
 * JQuery core version 1.7 or newer
 * JQuery UI version 1.9 or newer
@@ -30,7 +30,7 @@ Typically, all four scripts (jquery core, jquery-ui, store, and jquery-idleTimeo
 
 Use a browser like Mozilla Firefox with the developer Firebug addon to check that these four scripts are loaded and available on your page.
 
-###ALL REQUIRED SCRIPTS LOADED?
+####ALL REQUIRED SCRIPTS LOADED?
 Do you have the correct paths to the loaded scripts? View the HEAD section of page 'source', and look for the `<script>...</script>` tags. The links within the `<script>` tags should go to the correct script. If the links don't work correctly, perhaps the 'path' is incorrect?
 
 **Example - Load store.js and jquery-idleTimeout scripts**
@@ -38,7 +38,7 @@ Do you have the correct paths to the loaded scripts? View the HEAD section of pa
     <script src="javascripts/store.min.js" type="text/javascript"></script>
     <script src="javascripts/jquery-idleTimeout.min.js" type="text/javascript"></script>
 
-###JQUERY-IDLETIMEOUT SCRIPT CALLED?
+####JQUERY-IDLETIMEOUT SCRIPT CALLED?
 Typically, you would call the jquery-idleTimeout script in a '[document ready](http://learn.jquery.com/using-jquery-core/document-ready/)' function on your main or login page. You do not need to call jquery-idleTimeout multiple times. Once it's loaded, it should be available. Use something like Firefox and Firebug to check.
 
 **Document Ready Example:**
@@ -49,10 +49,10 @@ Typically, you would call the jquery-idleTimeout script in a '[document ready](h
       });
     });
 
-###IDLE TIMEOUT REDIRECTS TO '404 PAGE NOT FOUND'?
+####IDLE TIMEOUT REDIRECTS TO '404 PAGE NOT FOUND'?
 Note that you **must** include and set the public configuration variable, *redirectUrl*, to your site's logout or redirect page in the '[document ready](http://learn.jquery.com/using-jquery-core/document-ready/)' function. If you receive a '404 Page Not Found' at timeout, it is likely because this variable was not correctly configured.
 
 For more information on variables, please read the [Public Configuration Variables](https://github.com/JillElaine/jquery-idleTimeout/wiki/Public-Configuration-Variables) wiki page.
 
-###IFRAMES NOT WORKING?
+####IFRAMES NOT WORKING?
 Please read the [Iframes Information & Troubleshooting](https://github.com/JillElaine/jquery-idleTimeout/wiki/Iframes---Information-&-Troubleshooting) wiki page for help with iframes.
