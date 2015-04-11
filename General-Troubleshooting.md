@@ -9,7 +9,9 @@ One way to do this is to use [Mozilla Firefox](https://www.mozilla.org/en-US/fir
 *Jquery-idleTimeout-for-testing.js* includes iframe functionality and is heavily commented. You can learn quite a bit by reading the [code](https://github.com/JillElaine/jquery-idleTimeout/blob/master/jquery-idleTimeout-for-testing.js).
 
 ###TYPO OR CODE SYNTAX PROBLEM?
-Many issues can be traced to a typo, misspelling, missing semi-colon or comma, or other code syntax problem. If you've been staring at the code for a while and can't find the problem, get a friend to look or try again in the morning: a fresh pair of eyes is good!
+Many issues can be traced to a typo, misspelling, missing semi-colon or comma, or other code syntax problem. The [Public Configuration Variables](https://github.com/JillElaine/jquery-idleTimeout/wiki/Public-Configuration-Variables) are case-sensitive and must be spelled correctly.
+
+If you've been staring at the code for a while and can't find the problem, get a friend to look, or try again in the morning: a fresh pair of eyes is good!
 
 ###DEPENDENCIES MET?
 Required - load _before_ jquery-idleTimeout. Make sure you have the right version.
